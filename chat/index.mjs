@@ -13,7 +13,7 @@ const client = new OpenAI({
 });
 
 const stream = await client.chat.completions.create({
-  model: "moonshot/kimi-k2.6", // free through Apr 30, 2026
+  model: "moonshot/kimi-k2.6",
   messages: [
     { role: "system", content: "You are a precise, concise senior engineer." },
     { role: "user", content: "Explain edge inference in 50 words." },

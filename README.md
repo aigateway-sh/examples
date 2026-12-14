@@ -12,7 +12,7 @@ Five copy-paste-ready starter projects, each smaller than 100 lines. Same key, e
 
 ## One-time setup
 
-Get a key at [aigateway.sh/signin](https://aigateway.sh/signin) (free, no card). Set it once:
+Get a key at [aigateway.sh/signin](https://aigateway.sh/signin) and top up from $5 (pay as you go). Set it once:
 
 ```sh
 export AIGATEWAY_API_KEY=sk-aig-...
